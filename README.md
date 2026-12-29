@@ -1,4 +1,4 @@
-# .github-workflows-auto_commit.yml
+# .auto-commit-workflow
 name: Auto Commit
 
 on:
